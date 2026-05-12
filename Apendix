@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    char choice;
+
+    do {
+        float weight, height, bmi;
+
+        cout << "=== Simple BMI Calculator ===" << endl;
+
+        cout << "Enter your weight (kg): ";
+        cin >> weight;
+
+        cout << "Enter your height (m): ";
+        cin >> height;
+
+        bmi = weight / (height * height);
+
+        cout << "\nYour BMI is: " << bmi << endl;
+
+        if (bmi < 18.5) {
+            cout << "Category: Underweight" << endl;
+        }
+        else if (bmi < 25) {
+            cout << "Category: Normal" << endl;
+        }
+        else if (bmi < 30) {
+            cout << "Category: Overweight" << endl;
+        }
+        else {
+            cout << "Category: Obese" << endl;
+        }
+
+        cout << "\nDo you want to calculate again? (y/n): ";
+        cin >> choice;
+
+    } while(choice == 'y' || choice == 'Y');
+
+    return 0;
+}
